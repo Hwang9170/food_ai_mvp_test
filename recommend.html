@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Filter · 대안 부스</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="recommend">
+  <header>대안 부스 추천</header>
+  <main class="container">
+    <div class="card"><b>기준 부스:</b> <span id="from"></span></div>
+    <section class="card">
+      <h3 style="margin-top:0">주변 배치</h3>
+      <div id="mapMini"></div>
+    </section>
+    <section>
+      <h3 style="margin:8px 0">추천 리스트</h3>
+      <div id="recList" class="list"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <a href="map.html">MAP</a>
+    <a href="index.html">HOME</a>
+    <a href="mypage.html">MYPAGE</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

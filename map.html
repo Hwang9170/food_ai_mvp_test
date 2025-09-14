@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seoul 00 Festival · MAP</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="map-v2">
+  <header data-i18n="map">지도</header>
+  <main class="container">
+    <section class="card">
+      <div id="realMap" class="map-wrap real">
+        <div class="map-toolbar">
+          <button id="btnSuggest" class="map-btn">Suggest</button>
+        </div>
+        <div id="suggestBanner" class="suggest-banner hidden">What about there?</div>
+      </div>
+    </section>
+
+    <!-- Bottom Sheet -->
+    <section class="sheet">
+      <div class="row" style="justify-content:space-between; align-items:center">
+        <div>
+          <div id="sheetName" class="place-name">PLACE NAME</div>
+          <div class="muted">리뷰 1,087 · 영업 중</div>
+          <div class="muted">18km · 서울 강남구</div>
+        </div>
+        <div class="big-badge" id="sheetBadge">No Halal</div>
+      </div>
+      <div class="row" style="margin-top:10px; gap:12px">
+        <a class="btn secondary" href="menu-list.html?place=place1" data-i18n="menu">메뉴</a>
+        <a class="btn" href="menu-detail.html?place=place1&menu=m1" data-i18n="view_featured">대표메뉴 보기</a>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <a class="active" href="map.html" data-i18n="map">MAP</a>
+    <a href="index.html" data-i18n="home">HOME</a>
+    <a href="mypage.html" data-i18n="mypage">MYPAGE</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

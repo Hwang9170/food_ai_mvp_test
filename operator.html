@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Filter · 운영자</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="operator">
+  <header>운영자 포털 (데모)</header>
+  <main class="container">
+    <section class="card">
+      <p class="muted">문서 업로드 → OCR/분석(시뮬레이션) → 메뉴 적합도 자동 라벨링</p>
+      <div class="row" style="margin-top:8px">
+        <input type="file" />
+        <button id="ocrs-btn" class="btn">OCR 실행(시뮬레이션)</button>
+      </div>
+    </section>
+    <section id="ocrs"></section>
+  </main>
+
+  <nav class="tabbar">
+    <a href="map.html">MAP</a>
+    <a href="index.html">HOME</a>
+    <a href="mypage.html">MYPAGE</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

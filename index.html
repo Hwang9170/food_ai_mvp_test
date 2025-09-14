@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seoul 00 Festival · HOME</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <header data-i18n="title_home">Seoul 00 Festival</header>
+  <main class="container">
+    <section class="card">
+      <h2 data-i18n="qr_scan" style="margin:0">QR Scan</h2>
+      <div class="qr-box" style="margin:14px 0">
+        <video id="qr-video" playsinline></video>
+      </div>
+      <div class="qr-controls">
+        <button id="qr-start" class="btn" data-i18n="start_camera">Start Camera</button>
+        <button id="qr-stop" class="btn secondary" data-i18n="stop_camera">Stop</button>
+        <input id="qr-file" type="file" accept="image/*" capture="environment" />
+      </div>
+      <div id="qr-result" class="badge info"></div>
+      <div class="row" style="margin-top:8px">
+        <input id="qr-input" class="input" placeholder="부스 코드 (예: a1)" />
+        <button id="qr-scan" class="btn" data-i18n="scan">Scan</button>
+      </div>
+      <p id="scan-error" class="muted" style="margin-top:6px"></p>
+      <div id="scan-result" style="margin-top:10px"></div>
+    </section>
+
+    <section class="card" id="prefs">
+      <h3 data-i18n="special_diet" style="margin:0">Special diet</h3>
+      <div class="chips">
+        <button class="chip" data-key="halal" data-i18n="halal">Halal</button>
+        <button class="chip" data-key="vegan" data-i18n="vegan">Vegan</button>
+        <button class="chip" data-key="noPork" data-i18n="noPork">No Pork</button>
+        <button class="chip" data-key="noAlcohol" data-i18n="noAlcohol">No Alcohol</button>
+      </div>
+    </section>
+
+    <section>
+      <h3 style="margin:8px 0">추천 부스</h3>
+      <div id="recommend-top" class="list"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <a href="map.html" data-i18n="map">MAP</a>
+    <a href="index.html" class="active" data-i18n="home">HOME</a>
+    <a href="mypage.html" data-i18n="mypage">MYPAGE</a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
